@@ -1,0 +1,19 @@
+{
+  "name": "smart-grocery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Grocery List & Inventory Manager — full-stack monorepo (Next.js PWA + API + ingest microservice)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @grocery/api",
+    "dev:web": "npm run dev -w @grocery/web",
+    "build:web": "npm run build -w @grocery/web",
+    "db:setup": "npm run db:push -w @grocery/api",
+    "db:seed": "npm run db:seed -w @grocery/api"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
